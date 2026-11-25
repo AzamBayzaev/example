@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <RootNamespace>BazzarOn.Api</RootNamespace>
+        <NoWarn>$(NoWarn);NU1902;NU1903</NoWarn>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="FluentValidation" Version="12.1.1" />
+        <PackageReference Include="MediatR" Version="14.2.0" />
+        <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.12" />
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.11" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.14">
+          <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+          <PrivateAssets>all</PrivateAssets>
+        </PackageReference>
+        <PackageReference Include="Scalar.AspNetCore" Version="2.16.16" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\BazzarOn.Application\BazzarOn.Application.csproj" />
+        <ProjectReference Include="..\BazzarOn.Infrastructure\BazzarOn.Infrastructure.csproj" />
+        <ProjectReference Include="..\..\Shared\BazzarOn.Shared\BazzarOn.Shared.csproj" />
+        <ProjectReference Include="..\..\Shared\BazzarOn.Mediator.Helper\BazzarOn.Mediator.Helper.csproj" />
+    </ItemGroup>
+
+</Project>
